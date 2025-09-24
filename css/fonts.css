@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Fraunces-Regular";
+  font-weight: 400;
+  font-style: normal;
+  src: url(../fonts/Fraunces_72pt-Regular.woff) format("woff");
+}
+@font-face {
+  font-family: "Inter-Regular";
+  font-weight: 400;
+  font-style: normal;
+  src: url(../fonts/InterTight-Regular.woff) format("woff");
+}/*# sourceMappingURL=fonts.css.map */
